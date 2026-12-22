@@ -2,7 +2,6 @@
 
 A responsive, zero-dependency weather application built with **Vanilla JavaScript** and integrated with the **OpenWeatherMap API**. It presents real-time conditions alongside extended meteorological and environmental metrics—including Air Quality Index (AQI), Real Feel (apparent temperature), humidity, daily high/low temperatures, wind speed and direction, visibility, atmospheric pressure, and sunrise/sunset times.
 
-**Live Demo:** WeatherAppUsingOpenWeatherMapAPI
 
 ## Key Metrics & Features
 
@@ -26,7 +25,3 @@ const API_KEY = 'YOUR_API_KEY';
 ```
 
 > **Security Note:** Client-side API keys are visible in browser network traffic. For production deployments, proxy requests through a backend or serverless function and restrict key usage where supported.
-
-## Screenshots
-
-*Add desktop and mobile captures of the dashboard views (current conditions, AQI/metrics breakdown, and search states) here.*
